@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Siemreap&display=swap');
+*,
+::before,
+::after {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box; 
+}
+/* Set Rem USe For 10px */
+/* USing main parent FontSize 62.5% */
+
+html{
+    font-size: 62.5%;
+}
+body{
+   font-size: 16px;
+}
+/* :root swap all the same */
+:root{
+    --color-red: red;
+}
+h1,h2{
+    font-size: 2.2rem;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style-type: none;
+}
+span{
+    display: inline-block;
+}
+span,
+div,
+section,
+main,
+nav,
+article,
+i{
+    font-size: 1.8rem;
+}
+
+.container-width{
+    max-width: 80%;
+    margin: auto;
+}
+.btn{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+}
+.btn-one{
+    background-color: blue;
+}
+/* To Top Is General Rule To Do Website */
+/* HIde Logo In moBile */
+header{
+    display: none;
+}
+@media(min-width : 768px){
+    header{
+        background-color: black;
+        height: 120px;
+        display: block; /* Call Logo In Tablet */
+    }
+    .header{
+        height: 100%;
+        padding: 15px 0;
+    }
+    .header>img{
+        width: 90px;
+        height: 100%;
+    }
+    .navigation{
+        background-color: red;
+    } 
+    .nav>ul{
+        display: flex;
+        gap: 10px;
+    }
+    .nav>ul>li{
+      padding: 10px 15px;
+      
+    }
+    .nav ul li :first-child{
+        background-color: blue;
+    }
+    .nav ul li a{
+        color: white;
+    }
+}
+@media(min-width:1024px){
+
+}
